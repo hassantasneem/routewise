@@ -9,7 +9,7 @@ RouteWise models a courier company: register customers and parcels, track parcel
 ## Authors
 * **Muhammad Hassan Tasneem** - [GitHub Profile](https://github.com/hassantasneem)
 * **Mahad Itqaan Naser** - [GitHub Profile](https://github.com/mahaddnasir)
-* **Abdul Muqeed** - [GitHub Profile](https://github.com/Abdul-Muqeed602)
+* **Abdul Muqeet** - [GitHub Profile](https://github.com/Abdul-Muqeet602)
 ---
 
 ## Build and run (VS Code / Windows)
