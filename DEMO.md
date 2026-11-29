@@ -27,5 +27,3 @@ For registration on a fresh run: 22; 1, 104, Demo Customer, 03000000004, Demo Ad
 For disconnected-network checks: start a fresh run, enter 22, then 20, Isolated Depot. Option 14, 0, 8 finds no route; option 15 reports no spanning tree. Option 21, 0, 8, 2 connects the depot; shortest route to it becomes 2 km. See `tests/disconnected_dispatch_input.txt` for verifying that dispatch is blocked until a route exists.
 
 Sample location indexes: 0 Warehouse, 1 City Center, 2 University, 3 Hospital, 4 Airport, 5 Railway Station, 6 Industrial Area, 7 Residential Area.
-
-Take real screenshots of your own run for registration, urgent dispatch, tracking, and shortest route; also consider BST/AVL, BFS/DFS, undo and MST. Existing captures are from the Linux test environment.
