@@ -63,8 +63,6 @@ Choose **22** to load the example dataset into an empty system. Choose **17** to
 - `src/delivery/`: Request, Queue, MaxHeap, UndoStack, History, DeliveryManager.
 - `src/network/`: Graph, VertexQueue, Traversal, Dijkstra, Prim.
 - `src/common/Input.h`, `SampleData.h` and `src/main.cpp`: user input, sample loading and integration.
-- `tests/`: separate module tests and interactive application test inputs/recorded outputs.
-- `screenshots/`: actual Linux xterm captures of this version running with redirected test inputs. They are not Windows/VS Code screenshots; capture your own demonstration screenshots before submission.
 
 Records are allocated once. Hash and trees, delivery requests and undo records borrow the same Parcel pointer. History stores status snapshots. Only RecordArray deletes customers and parcels; other structures delete their own nodes or arrays. Objects owning memory must not be copied or assigned; this program passes them by reference and does not copy them.
 
@@ -108,23 +106,6 @@ See `DEMO.md` for exact inputs. Expected original sample results: urgent dispatc
 
 The sample is in `data/sample.txt`: location count and names (one per line); road count and rows `source destination distance`; customer count and four lines per customer (`id`, `name`, `phone`, `address`); parcel count and rows `trackingId customerId sourceIndex destinationIndex weight priority`. Indices are zero-based. Loading is intentionally only for an empty system; a malformed file can leave partial data, so restart and correct the file before retrying. The included file has been tested.
 
-## Independent module tests
-
-From the repository root:
-
-```powershell
-g++ -std=c++11 -Wall -Wextra -pedantic tests/records_test.cpp -o records_test.exe
-.\records_test.exe
-g++ -std=c++11 -Wall -Wextra -pedantic tests/delivery_test.cpp -o delivery_test.exe
-.\delivery_test.exe
-g++ -std=c++11 -Wall -Wextra -pedantic tests/network_test.cpp -o network_test.exe
-.\network_test.exe
-```
-
-For application test inputs on Windows PowerShell, use `Get-Content tests/demo_input.txt | .\routewise.exe` (or Command Prompt `routewise.exe < tests/demo_input.txt`). On Linux `./routewise < tests/demo_input.txt`. Tests use standard `assert` from `<cassert>`; it is only a test utility and is not a data structure. `tests/verification.txt` records the checks actually performed.
-
 ## Scope and decisions
 
 The eight specification modules and 18 sample menu actions are covered, with options 19–22 exposing history, location/road editing and sample data. Custom structures replace all assessment STL containers. No custom templates, lambdas, exceptions, `auto`, stringstream, pointer-to-pointer, overloaded operators, command-line arguments, GUI, login, database, persistent storage or advanced reporting. Basic C++ features such as `struct`, `class`, `enum`, references, recursive tree functions, `new/delete`, `string`, `fstream`, `iomanip`, header guards and `long long` remain. Graph matrix allocation uses a flat dynamic array rather than double pointers. The specification lists singly/doubly/circular linked lists in course alignment but does not explicitly require each variant in the modules; singly and doubly linked lists are implemented, no separate circular list or driver subsystem. Confirm with the instructor if all three variants are expected.
-
-See `TEAM_WORKFLOW.md` for branch ownership and honest contribution workflow. No remote repository has been created or published by this package.
