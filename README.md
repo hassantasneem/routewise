@@ -4,7 +4,15 @@ CL2001 Data Structures Lab | Console C++ application | Three-member team
 
 RouteWise models a courier company: register customers and parcels, track parcels, schedule normal and urgent deliveries, undo status changes, and find efficient routes in a weighted city network.
 
-**Team:** Replace this line with the three real member names/roll numbers and their actual contributions. This revised implementation is an AI-assisted reference; review, test, adapt and acknowledge assistance as required by your course policy.
+---
+
+## Team
+* **Muhammad Hassan Tasneem** - [GitHub Profile](https://github.com/hassantasneem)
+* **Mahad Itqaan Naser** - [GitHub Profile](https://github.com/mahaddnasir)
+* **Abdul Muqeet** - [GitHub Profile](https://github.com/Abdul-muqeet602)
+
+---
+
 
 ## Build and run (VS Code / Windows)
 
